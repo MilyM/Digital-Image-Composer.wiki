@@ -1,5 +1,5 @@
-# OPIS
+## OPIS
 Digital Image Composer to wtyczka rozszerzająca funkcjonalność oprogramowania QGIS. Przeznaczona jest do tworzenia kompozycji barwnych na podstawie pobranych danych satelitarnych w postaci rastrów dla każdego kanału oddzielnie. Minimalna wymagana wersja oprogramowania QGIS to 3.28. Całość graficznego interfejsu użytkowania została zbudowana w oparciu o bibliotekę pyQt, która jest pochodną biblioteki QT. Baza GUI została zaprojektowana w oparciu o instancje klasy QDockWidget, która przystosowana jest do wyświetlania okna w postaci zadokowanego elementu interfejsu głównego oprogramowania (QGIS).
 
-# Potencjalni użytkownicy
+## Potencjalni użytkownicy
 Aplikacja skierowana jest do użytkowników pracujących przy analizie danych satelitarnych. Oprogramowanie pozwala w przyjazny sposób tworzyć kompozycje barwne co sprzyja nauce podstawowych aspektów pracy z danymi satelitarnymi. Głównym beneficjentem są studenci kierunków Geoinformacja, Informatyka Geoprzestrznna, Geodezja. Wtyczka znajdzie też zastosowanie u osób zajmujących się profesjonalnie analizą danych satelitarnych choćby wykorzystana do przeglądania posiadanych danych 
