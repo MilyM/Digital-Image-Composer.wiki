@@ -121,7 +121,7 @@ Używanie Fast Mode nie różni się od podstawowej procedury. Zamiast ustawiać
 ***
 ![image](https://github.com/MilyM/Digital-Image-Composer/assets/47924879/f44d0834-0d22-47f8-b615-418c822e9736)
 
-### Pliki źródłowe
+# Pliki źródłowe
 Projekt aplikacji został stworzony przez wtyczkę Plugin Builder 3. Jest to narzędzie, które ułatwia tworzenie autorskich wtyczek. Tworzy ono wszystkie potrzebne pliki, zgodnie 
 z wytycznymi użytkownika, do prawidłowego działania wewnątrz oprogramowania QGIS. Tworzone są również pliki ze skryptami do wdrażania aplikacji, testowania oraz inne szerzej opisane w dokumentacji. Obsługa GUI zgodna z dokumentacja QT dla wykorzystania w języku Python.
 
