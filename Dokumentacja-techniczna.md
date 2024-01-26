@@ -121,26 +121,26 @@ Używanie Fast Mode nie różni się od podstawowej procedury. Zamiast ustawiać
 ***
 ![image](https://github.com/MilyM/Digital-Image-Composer/assets/47924879/f44d0834-0d22-47f8-b615-418c822e9736)
 
-# Pliki źródłowe
+### Pliki źródłowe
 Projekt aplikacji został stworzony przez wtyczkę Plugin Builder 3. Jest to narzędzie, które ułatwia tworzenie autorskich wtyczek. Tworzy ono wszystkie potrzebne pliki, zgodnie 
 z wytycznymi użytkownika, do prawidłowego działania wewnątrz oprogramowania QGIS. Tworzone są również pliki ze skryptami do wdrażania aplikacji, testowania oraz inne szerzej opisane w dokumentacji. Obsługa GUI zgodna z dokumentacja QT dla wykorzystania w języku Python.
 
-# Plik di_composer_dockwidget_base.ui
+### Plik di_composer_dockwidget_base.ui
 Jest to plik zawierający dane w formacie xml. Służy do przechowywania elementów graficznego interfejsu użytkownika. Tworzony automatycznie przez wtyczkę Plugin Builder 3. W przypadku aplikacji Digital Image Composer został edytowany do stanu opisanego w sekcjach wyżej . Edycja nastąpiła z poziomu programu QT Designer, który jest dedykowany do tworzenia tego rodzaju plików.
 
-# Plik di_composer_dockwidget.py
+### Plik di_composer_dockwidget.py
 Plik zawierający skrypt w języku Python, który obsługuje elementy graficznego interfejsu użytkownika.  Klasa zaimplementowana w skrypcie nosząca nazwie „ComposerDockWidget” dziedziczy z dwóch innych klas: „QDockWidget” oraz „FORM_CLASS”. Pierwsza z nich daje możliwość dokowania okna wtyczki w aplikacji głównej (QGIS), druga natomiast tworzona jest na podstawie pliku z rozszerzeniem „ui”. Poszczególne metody zaimplementowane wewnątrz klasy „QDockWidget” zostały opisane bezpośrednio w kodzie źródłowym za pomocą komentarzy.
 
-# Plik tools.py
+### Plik tools.py
 Plik zawierający skrypt w języku Python, zawierający funkcje obsługi plików tekstowych, folderów oraz tworzenia kompozycji barwnych. Każda funkcja zawiera opis działania oraz parametrów wejściowych i wyjściowych. Funkcje zostały stworzone z myślą do wykorzystania przy innych projektach.
 
-$ Plik settings_dialog.ui
+### Plik settings_dialog.ui
 Jest to plik zawierający dane wyglądu graficznego interfejsu użytkownika. Utworzony z wykorzystaniem QT Designer. Zawiera elementy opisane w sekcji Tworzenie pliku
 
-# Plik settings_dialog.py
+### Plik settings_dialog.py
 	Plik obsługujący GUI zawarte w pliku z rozszerzeniem „ui”. Klasa zawarta w skrypcie o nazwie „SettingsDialog” dziedziczny z dwóch klas: „QDialog”, która jest oknem bazowym, oraz „FORM_CLASS” zawierająca poszczególne elementy opisane w sekcji Tworzenie pliku.
 
-# Plik fastmode.txt
+### Plik fastmode.txt
 Plik tekstowy potrzebny do działania modułu fast mode. Zawiera informacje odnośnie kolejności kanałów dla danej kompozycji w zależności od satelity i przyjętych skrótów nazw kanałów. Aby dodać kolejne możliwości tworzenia kompozycji należy edytować plik. Każda nowa linia zawiera inną kompozycje. Aby wtyczka działała prawidłowo każda linia pliku powinna zostać utworzona według schematu:
  
 **nazwa_satelity;nazwa_kompozycji;kanał1,kanał2,kanał3**
