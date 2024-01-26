@@ -138,7 +138,7 @@ Plik zawierający skrypt w języku Python, zawierający funkcje obsługi plików
 Jest to plik zawierający dane wyglądu graficznego interfejsu użytkownika. Utworzony z wykorzystaniem QT Designer. Zawiera elementy opisane w sekcji Tworzenie pliku
 
 ### Plik settings_dialog.py
-	Plik obsługujący GUI zawarte w pliku z rozszerzeniem „ui”. Klasa zawarta w skrypcie o nazwie „SettingsDialog” dziedziczny z dwóch klas: „QDialog”, która jest oknem bazowym, oraz „FORM_CLASS” zawierająca poszczególne elementy opisane w sekcji Tworzenie pliku.
+Plik obsługujący GUI zawarte w pliku z rozszerzeniem „ui”. Klasa zawarta w skrypcie o nazwie „SettingsDialog” dziedziczny z dwóch klas: „QDialog”, która jest oknem bazowym, oraz „FORM_CLASS” zawierająca poszczególne elementy opisane w sekcji Tworzenie pliku.
 
 ### Plik fastmode.txt
 Plik tekstowy potrzebny do działania modułu fast mode. Zawiera informacje odnośnie kolejności kanałów dla danej kompozycji w zależności od satelity i przyjętych skrótów nazw kanałów. Aby dodać kolejne możliwości tworzenia kompozycji należy edytować plik. Każda nowa linia zawiera inną kompozycje. Aby wtyczka działała prawidłowo każda linia pliku powinna zostać utworzona według schematu:
